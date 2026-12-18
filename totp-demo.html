@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<title>TOTP Demo | nfcryp.to</title>
+	<title>TOTP Demo | nfcrypto</title>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<link rel="stylesheet" href="https://calamity-inc.github.io/Silver/base.css">
@@ -40,7 +40,7 @@
 			document.getElementById("value").textContent = hotp(secret, os.unixseconds() // 30)
 		end
 
-		local uri = "otpauth://totp/nfcryp.to totp demo?secret="..base32.encode(secret, false)
+		local uri = "otpauth://totp/nfcrypto totp demo?secret="..base32.encode(secret, false)
 		print(uri)
 		local c = canvas.qrcode(uri, { bg = 0x111111, fg = 0xffffff, border = 0, ecl = "low" })
 		c:mulsize(6)

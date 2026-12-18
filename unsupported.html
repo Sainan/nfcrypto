@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<title>Unsupporting Browser | nfcryp.to</title>
+	<title>Unsupporting Browser | nfcrypto</title>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<link rel="stylesheet" href="https://calamity-inc.github.io/Silver/base.css">
@@ -11,7 +11,7 @@
 	<p>To make use of this tool, please open the page in a browser with NFC support (Chrome for Android, Opera Android, Samsung Browser).</p>
 	<img id="qrcode" />
 	<script>
-		const toolUrl = `https://nfcryp.to/${location.hash.replace("#", "")}`;
+		const toolUrl = `https://sainan.github.io/nfcrypto/${location.hash.replace("#", "")}`;
 
 		if (("NDEFReader" in window) && ("BarcodeDetector" in window)) {
 			location.href = toolUrl;

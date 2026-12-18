@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<title>QR Code to NFC Writer | nfcryp.to</title>
+	<title>QR Code to NFC Writer | nfcrypto</title>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<link rel="stylesheet" href="https://calamity-inc.github.io/Silver/base.css">
@@ -14,7 +14,7 @@
 	</center>
 	<script>
 		if (!("BarcodeDetector" in window) || !("NDEFReader" in window)) {
-			location.href = "/unsupported#qr-to-nfc";
+			location.href = "unsupported#qr-to-nfc";
 		}
 
 		const video = document.getElementById("video");
@@ -66,7 +66,7 @@
 			ndef
 			.write({
 				records: [
-					{ recordType: "url", data: "https://nfcryp.to" },
+					{ recordType: "url", data: "https://sainan.github.io/nfcrypto/" },
 					{ recordType: "text", data: text },
 				],
 			})
